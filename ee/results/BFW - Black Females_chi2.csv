@@ -1,0 +1,5 @@
+Model Name,Accuracy
+ArcFace,0.648
+OpenFace,0.616
+DeepFace,0.632
+Facenet,0.72
